@@ -1,0 +1,7 @@
+path: <TANTRIX_DATA_DIR>
+
+train: data1
+val: data1
+
+nc: 1
+names: ["tile"]
