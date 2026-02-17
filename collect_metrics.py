@@ -7,7 +7,7 @@ import tlc
 
 tlc.register_project_url_alias("TANTRIX_DATA_DIR", "/home/markus/data/privat/tantrix")
 
-NUMBER = 20
+NUMBER = 24
 
 SAVE_DIR = f"/home/markus/repos/roboxi_3lc/runs/detect/train{NUMBER}"
 
@@ -19,11 +19,17 @@ class_1_table = tlc.Table.from_url(CLASS_ONE_TABLE_URL).latest()
 CLASS_56_TABLE_URL = "/home/markus/snap/code/208/.local/share/3LC/projects/privat_tantrix/datasets/coco_dataset_tantrix/tables/atleast1"
 class_56_table = tlc.Table.from_url(CLASS_56_TABLE_URL).latest()
 
+run = tlc.active_run()
+
+if run is None:
+    run = tlc.init(project_name=PROJECT_NAME, run_name="run_collect_on_table")
+
 chosen_table = class_56_table
 
 settings = Settings(
     image_embeddings_dim=2,
     sampling_weights=True,
+    run_name=run.name,
     exclude_zero_weight_training=True,
     exclude_zero_weight_collection=False,
 )
@@ -31,13 +37,13 @@ settings = Settings(
 
 
 model = YOLO(MODEL_PATH)
-collect_results = model.collect(tables={"val": chosen_table}, settings=settings, conf=0.0005, save_txt=True, save_conf=True)
+collect_results = model.collect(tables={"val": chosen_table}, settings=settings, conf=0.001, save_txt=True, save_conf=True)
 
 
 val_results = collect_results["val"]
 
 
-
+run.set_status_completed()
 # import json
 # from typing import List, Dict, Any, Optional
 # import numpy as np

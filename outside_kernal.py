@@ -6,7 +6,9 @@ import tlc
 
 tlc.register_project_url_alias("TANTRIX_DATA_DIR", "/home/markus/data/privat/tantrix")
 
-SAVE_DIR = "/home/markus/repos/roboxi_3lc/runs/detect/train19"
+NUMBER = 23
+
+SAVE_DIR = f"/home/markus/repos/roboxi_3lc/runs/detect/train{NUMBER}"
 
 MODEL_PATH = f"{SAVE_DIR}/weights/best.pt"
 
@@ -14,7 +16,7 @@ CLASS_ONE_TABLE_URL = "/home/markus/snap/code/208/.local/share/3LC/projects/priv
 class_1_table = tlc.Table.from_url(CLASS_ONE_TABLE_URL).latest()
 
 CLASS_56_TABLE_URL = "/home/markus/snap/code/208/.local/share/3LC/projects/privat_tantrix/datasets/coco_dataset_tantrix/tables/confirming_where_multi_boundingbox"
-class_56_table = tlc.Table.from_url(CLASS_56_TABLE_URL).latest()
+class_56_table = tlc.Table.from_url("CLASS_56_TABLE_URL").latest()
 
 chosen_table = class_56_table
 
@@ -38,7 +40,7 @@ model.load(MODEL_PATH)
 
 # print(freeze_results)
 
-results = model.train(tables=tables, settings=settings, epochs=100, patience=0)
+results = model.train(tables=tables, settings=settings, epochs=1000, patience=0)
 
 print(results)
 

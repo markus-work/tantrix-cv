@@ -1,0 +1,241 @@
+{
+  "description": "Bounding boxes",
+  "display_importance": 4003,
+  "values": {
+    "image_width": {
+      "value": {
+        "type": "int32"
+      }
+    },
+    "image_height": {
+      "value": {
+        "type": "int32"
+      }
+    },
+    "bb_list": {
+      "description": "Bounding boxes",
+      "size0": {
+        "type": "int32",
+        "min": 0,
+        "max": 1000,
+        "enforce_min": true
+      },
+      "values": {
+        "x0": {
+          "value": {
+            "number_role": "bounding_box_min_x"
+          }
+        },
+        "x1": {
+          "value": {
+            "number_role": "bounding_box_size_x"
+          }
+        },
+        "y0": {
+          "value": {
+            "number_role": "bounding_box_min_y"
+          }
+        },
+        "y1": {
+          "value": {
+            "number_role": "bounding_box_size_y"
+          }
+        },
+        "label": {
+          "value": {
+            "type": "int32",
+            "number_role": "label",
+            "map": {
+              "1.0": {
+                "internal_name": "YYBRBR"
+              },
+              "2.0": {
+                "internal_name": "YYBRRB"
+              },
+              "3.0": {
+                "internal_name": "RRBBYY"
+              },
+              "4.0": {
+                "internal_name": "YRBRYB"
+              },
+              "5.0": {
+                "internal_name": "YYRBBR"
+              },
+              "6.0": {
+                "internal_name": "RBYBRY"
+              },
+              "7.0": {
+                "internal_name": "BBYRYR"
+              },
+              "8.0": {
+                "internal_name": "BBRYRY"
+              },
+              "9.0": {
+                "internal_name": "YBRBYR"
+              },
+              "10.0": {
+                "internal_name": "YYRBRB"
+              },
+              "11.0": {
+                "internal_name": "RRBYBY"
+              },
+              "12.0": {
+                "internal_name": "RRYBYB"
+              },
+              "13.0": {
+                "internal_name": "BBYRRY"
+              },
+              "14.0": {
+                "internal_name": "YYBBRR"
+              },
+              "15.0": {
+                "internal_name": "GGRYYR"
+              },
+              "16.0": {
+                "internal_name": "GGYRRY"
+              },
+              "17.0": {
+                "internal_name": "YYGRGR"
+              },
+              "18.0": {
+                "internal_name": "YYRGRG"
+              },
+              "19.0": {
+                "internal_name": "RRGYGY"
+              },
+              "20.0": {
+                "internal_name": "RRYGYG"
+              },
+              "21.0": {
+                "internal_name": "GGRRYY"
+              },
+              "22.0": {
+                "internal_name": "YYGRRG"
+              },
+              "23.0": {
+                "internal_name": "GYYRRG"
+              },
+              "24.0": {
+                "internal_name": "GGBRRB"
+              },
+              "25.0": {
+                "internal_name": "GGRRBB"
+              },
+              "26.0": {
+                "internal_name": "BBGRRG"
+              },
+              "27.0": {
+                "internal_name": "RRBGBG"
+              },
+              "28.0": {
+                "internal_name": "GGBBRR"
+              },
+              "29.0": {
+                "internal_name": "RRGBGB"
+              },
+              "30.0": {
+                "internal_name": "GGRBBR"
+              },
+              "31.0": {
+                "internal_name": "GGRYRY"
+              },
+              "32.0": {
+                "internal_name": "RYGYRG"
+              },
+              "33.0": {
+                "internal_name": "GGYRYR"
+              },
+              "34.0": {
+                "internal_name": "GYRYGR"
+              },
+              "35.0": {
+                "internal_name": "GRYRGY"
+              },
+              "36.0": {
+                "internal_name": "GGRBRB"
+              },
+              "37.0": {
+                "internal_name": "BBGRGR"
+              },
+              "38.0": {
+                "internal_name": "BBRGRG"
+              },
+              "39.0": {
+                "internal_name": "RBGBRG"
+              },
+              "40.0": {
+                "internal_name": "RGBGRB"
+              },
+              "41.0": {
+                "internal_name": "GGBRBR"
+              },
+              "42.0": {
+                "internal_name": "BGRGBR"
+              },
+              "43.0": {
+                "internal_name": "GGBBYY"
+              },
+              "44.0": {
+                "internal_name": "BGYGBY"
+              },
+              "45.0": {
+                "internal_name": "GGYYBB"
+              },
+              "46.0": {
+                "internal_name": "GGBYBY"
+              },
+              "47.0": {
+                "internal_name": "GGYBBY"
+              },
+              "48.0": {
+                "internal_name": "GGBYYB"
+              },
+              "49.0": {
+                "internal_name": "YYGBBG"
+              },
+              "50.0": {
+                "internal_name": "YGBGYB"
+              },
+              "51.0": {
+                "internal_name": "BYGYBG"
+              },
+              "52.0": {
+                "internal_name": "GGYBYB"
+              },
+              "53.0": {
+                "internal_name": "YYGBGB"
+              },
+              "54.0": {
+                "internal_name": "YYBGBG"
+              },
+              "55.0": {
+                "internal_name": "BBGYGY"
+              },
+              "56.0": {
+                "internal_name": "BBYGYG"
+              }
+            }
+          }
+        }
+      }
+    },
+    "segmentation": {
+      "writable": false,
+      "display_importance": -1,
+      "size0": {
+        "type": "int32",
+        "min": 0,
+        "max": 1000,
+        "enforce_min": true
+      },
+      "size1": {
+        "type": "int32",
+        "min": 0,
+        "max": 10000,
+        "enforce_min": true
+      },
+      "value": {}
+    }
+  },
+  "internal_name": "bbs"
+}
